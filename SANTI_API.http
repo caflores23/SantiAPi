@@ -1,0 +1,6 @@
+@SANTI_API_HostAddress = http://localhost:5071
+
+GET {{SANTI_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
