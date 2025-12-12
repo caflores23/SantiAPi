@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SANTI_API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a2a43738f6272389eafe8a32be214815d7053ed")]
 [assembly: System.Reflection.AssemblyProductAttribute("SANTI_API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SANTI_API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

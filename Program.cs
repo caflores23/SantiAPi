@@ -7,7 +7,7 @@ using System.Reflection;
 using System.Security.Cryptography;
 
 const string Micors = "MiCors";
-const string Origin = "https://localhost:7148";
+const string Origin = "https://localhost:7030";
 var builder = WebApplication.CreateBuilder(args);
 
 
